@@ -1,0 +1,100 @@
+body
+{
+    background-color: blanchedalmond;
+
+}
+.header
+{
+    margin: auto;
+    width: 80%;
+    height:60%;
+    align-content: center;
+    text-align: center;
+}
+h1
+{
+    color: darkorange;
+    font-family:Jokerman;
+}
+.header img
+{
+    width:90%;
+    height:300px;
+    border: 3px solid orange;
+    
+}
+.media1
+{
+    width: 350px;
+    height: 300px;
+    border: 4px ridge lightblue;
+    float:left;
+    text-align: center;
+    padding-top: 10px;
+    box-shadow: 10px 10px 10px grey;
+    margin: 6px;
+    background-image: radial-gradient(orange,pink);
+}
+.media1 img
+{
+    width: 300px;
+    height: 250px;
+    border: 4px ridge lightblue;
+    border-radius: 10%;
+}
+.para
+{
+    text-align: center;
+    color: orange;
+    font-size: x-large;
+}
+.media2
+{
+    width: 350px;
+                height: 75px;
+                border: 3px solid orange;
+                float: left;
+                margin: 7px;
+                text-align: center;
+                padding-top: 10px;
+                box-shadow: 10px 10px 10px grey;
+                background-image: radial-gradient(orange,pink);
+
+}
+.psongs
+{
+    text-align: center;
+    color: orange;
+    font-size: x-large;
+
+}
+
+.pvideos
+{
+    text-align: center;
+    color: orange;
+    font-size: x-large;
+    margin-top: 100px;
+}
+.media3
+{
+    width: 475px;
+    height: 450px;
+    float: left;
+    border: 3px solid orange;
+    margin: 10px;
+    padding-left: 40px;
+    background-image: radial-gradient(orange,pink);
+    margin-left: 150px;
+}
+
+.media3 video
+{
+    width: 450px;
+    height:400px;
+    
+}
+iframe
+{
+    margin-left: 6px;
+}
